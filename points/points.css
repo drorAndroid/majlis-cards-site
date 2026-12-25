@@ -1,0 +1,4 @@
+/* Dallah Cards: the same pages in its own night colours. */
+:root { --oud: #0E2529; --timber: #173A40; --sand: #E9DFC6; --ivory: #F5EEE0; --sadu: #1F6B70; --brass: #C9A45E; --amber: #F0C46C; --shadow: #081719; }
+.button:hover { background: #28858b; }
+.hero { background-image: url("img/cover.jpg"); background-position: center; }
