@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حمّل مجلس الورق: بلوت وطرنيب وتركس</title>
+<meta name="description" content="مجلس الورق: بلوت وطرنيب وتركس في مجلس واحد. حمّل اللعبة مجانًا على أندرويد من Google Play.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="bar">
+  <img src="../img/icon.png" alt="">
+  <a class="name" href="index.html">مجلس الورق</a>
+  <nav>
+    <a href="terms.html">الشروط</a>
+    <a href="privacy.html">الخصوصية</a>
+    <a href="support.html">الدعم</a>
+  </nav>
+</header>
+<div class="hero" role="img" aria-label="مجلس الورق: خمس أوراق فوق طاولة المجلس مع فوانيس ودلّة"></div>
+<main class="get">
+<h1>مجلس الورق</h1>
+<p class="lead">بلوت وطرنيب وتركس في مجلس واحد.</p>
+<p><a class="button big play" href="https://play.google.com/store/apps/details?id=com.majliscards.game&amp;referrer=utm_source%3Dmajlis_site%26utm_medium%3Ddownload_page">حمّل اللعبة من <span class="ltr">Google Play</span></a></p>
+<p class="muted">مجانًا على أندرويد · فيها مشتريات اختيارية داخل التطبيق</p>
+<ul class="points">
+  <li>العب أونلاين مع ربعك على طاولة خاصة، أو ادخل طاولة عامة.</li>
+  <li>بطولات كل ليلة ودوري أسبوعي.</li>
+  <li>العب بدون نت متى ما تبي.</li>
+  <li>هدية مجانية كل يوم.</li>
+</ul>
+<p><a class="button big play" href="https://play.google.com/store/apps/details?id=com.majliscards.game&amp;referrer=utm_source%3Dmajlis_site%26utm_medium%3Ddownload_page">حمّل اللعبة من <span class="ltr">Google Play</span></a></p>
+<div class="card notice">
+<p>للبالغين من عمر 18 سنة فأكثر. اللعبة ما فيها مقامرة بأموال حقيقية ولا أي فرصة لربح مال أو جوائز. الفيش للّعب فقط وليس لها قيمة نقدية.</p>
+</div>
+</main>
+<footer>
+  © 2026 <span class="ltr">Greenstech</span> ·
+  <a href="terms.html">الشروط</a><a href="privacy.html">الخصوصية</a><a href="support.html">الدعم</a><a href="delete-account.html">حذف الحساب</a>
+</footer>
+<script>
+// Pass the visitor's campaign tags (if any) on to Google Play, so installs can be attributed.
+(function () {
+  var q = new URLSearchParams(location.search), keep = [];
+  ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) {
+    var v = q.get(k);
+    if (v && /^[A-Za-z0-9_.-]{1,40}$/.test(v)) keep.push(k + "=" + v);
+  });
+  if (!keep.length) return;
+  var href = "https://play.google.com/store/apps/details?id=com.majliscards.game&referrer=" + encodeURIComponent(keep.join("&"));
+  document.querySelectorAll("a.play").forEach(function (a) { a.href = href; });
+})();
+</script>
+</body>
+</html>
